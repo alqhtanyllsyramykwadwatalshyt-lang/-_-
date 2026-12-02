@@ -1,0 +1,6 @@
+{
+  "name": "مصنع جيزان للصناعات البلاستيكية — مراحل التصنيع السبع",
+  "description": "جولة تعريفية تفاعلية لمراحل تصنيع أنابيب PVC السبع في مصنع جيزان للصناعات البلاستيكية مع مركز تحميل ومشاركة الفيديو والكتالوجات الهندسية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
